@@ -47,6 +47,7 @@ SITES = {
     "fathersonandholyghost.com":        "Father, Son and Holy Ghost",
     "thehundredfoldbook.com":           "The Hundredfold",
     "dominionbookco.com":               "Dominion Book Co",
+    "isaiahjohnsonphotography.com":     "Isaiah Johnson Photography",
 }
 
 TIMEOUT = 20
